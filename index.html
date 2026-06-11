@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sri Lakshmi Sai | Portfolio</title>
+<meta name="description" content="Professional Portfolio of Sri Lakshmi Sai">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f8fafc;
+color:#1e293b;
+overflow-x:hidden;
+}
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+padding:18px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(15,23,42,.95);
+z-index:1000;
+box-shadow:0 2px 15px rgba(0,0,0,0.2);
+}
+
+.logo{
+font-size:32px;
+font-weight:700;
+color:#38bdf8;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav ul a{
+text-decoration:none;
+color:#fff;
+font-weight:500;
+font-size:18px;
+transition:.3s;
+}
+
+nav ul a:hover{
+color:#38bdf8;
+}
+
+.hero{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#0f172a,#1e3a8a);
+color:#fff;
+padding:120px 10%;
+text-align:center;
+}
+
+.hero h1{
+font-size:78px;
+margin-bottom:10px;
+}
+
+.hero h2{
+font-size:38px;
+color:#38bdf8;
+margin:20px 0;
+height:50px;
+}
+
+.hero p{
+font-size:22px;
+max-width:900px;
+margin:auto;
+line-height:1.8;
+}
+
+.btn{
+display:inline-block;
+padding:16px 35px;
+background:#38bdf8;
+color:#fff;
+text-decoration:none;
+border-radius:30px;
+margin:10px;
+font-size:18px;
+font-weight:600;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-4px);
+background:#0ea5e9;
+}
+
+section{
+padding:90px 10%;
+}
+
+.title{
+text-align:center;
+font-size:52px;
+margin-bottom:50px;
+color:#0f172a;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+margin-bottom:25px;
+}
+
+.skills-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.skill-card{
+background:white;
+padding:25px;
+text-align:center;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+font-size:20px;
+font-weight:600;
+}
+
+.project{
+background:white;
+padding:30px;
+border-radius:15px;
+margin-bottom:20px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.project h3{
+margin-bottom:10px;
+font-size:28px;
+color:#1e3a8a;
+}
+
+.project p{
+font-size:18px;
+line-height:1.8;
+}
+
+.education-card{
+background:white;
+padding:25px;
+margin-bottom:20px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+font-size:20px;
+}
+
+.contact{
+background:#0f172a;
+color:white;
+text-align:center;
+}
+
+.contact .title{
+color:white;
+}
+
+.contact p{
+font-size:22px;
+margin:15px 0;
+}
+
+footer{
+background:black;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+footer p{
+margin:10px 0;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:50px;
+}
+
+.hero h2{
+font-size:28px;
+}
+
+.hero p{
+font-size:18px;
+}
+
+nav ul{
+display:none;
+}
+
+.title{
+font-size:40px;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="logo">Portfolio</div>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<section class="hero" id="home">
+<div>
+
+<h1>Sri Lakshmi Sai</h1>
+
+<h2 id="typing"></h2>
+
+<p>
+Passionate B.Tech Student specializing in Software Development,
+Machine Learning, Problem Solving and Web Development.
+Dedicated to building impactful applications and continuously
+learning emerging technologies.
+</p>
+
+<br><br>
+
+<a href="https://github.com/srilakshmisaichitturi-hue" target="_blank" class="btn">
+GitHub
+</a>
+
+<a href="https://www.linkedin.com/in/srilakshmisai-chitturi-0ba72b32b/" target="_blank" class="btn">
+LinkedIn
+</a>
+
+<a href="resume.pdf" download class="btn">
+📄 Download Resume
+</a>
+
+<a href="mailto:srilakshmisaichitturi@gmail.com?subject=Hiring Inquiry" class="btn">
+💼 Hire Me
+</a>
+
+</div>
+</section>
+
+<section id="about">
+
+<h1 class="title">About Me</h1>
+
+<div class="card">
+
+<p style="font-size:21px;line-height:2;text-align:center">
+
+I am Sri Lakshmi Sai, currently pursuing B.Tech at
+Vignan Foundation for Science, Technology and Research.
+
+I possess strong knowledge in Java, Python, HTML, CSS,
+JavaScript, MySQL, Data Structures, OOP and Machine Learning.
+
+I enjoy solving real-world problems through technology and
+developing innovative software solutions.
+
+</p>
+
+</div>
+
+</section>
+
+<section id="skills">
+
+<h1 class="title">Technical Skills</h1>
+
+<div class="skills-grid">
+
+<div class="skill-card">Java</div>
+
+<div class="skill-card">Python</div>
+
+<div class="skill-card">C Programming</div>
+
+<div class="skill-card">HTML</div>
+
+<div class="skill-card">CSS</div>
+
+<div class="skill-card">JavaScript</div>
+
+<div class="skill-card">MySQL</div>
+
+<div class="skill-card">DBMS</div>
+
+<div class="skill-card">Machine Learning</div>
+
+<div class="skill-card">Data Structures</div>
+
+<div class="skill-card">OOP</div>
+
+<div class="skill-card">Problem Solving</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h1 class="title">Projects</h1>
+
+<div class="project">
+
+<h3>Helio Predict</h3>
+
+<p>
+Machine Learning project focused on energy prediction,
+analysis and optimization using predictive algorithms.
+</p>
+
+</div>
+
+<div class="project">
+
+<h3>Student Management System</h3>
+
+<p>
+Java-based desktop application developed using
+Object-Oriented Programming concepts to manage
+student information efficiently.
+</p>
+
+</div>
+
+</section>
+
+<section id="education">
+
+<h1 class="title">Education</h1>
+
+<div class="education-card">
+🎓 B.Tech – Vignan Foundation for Science, Technology and Research
+<br>
+CGPA: 7.08
+</div>
+
+<div class="education-card">
+🎓 Intermediate – Tirumala Junior College
+<br>
+Marks: 972
+</div>
+
+<div class="education-card">
+🎓 SSC – Bhashyam School
+<br>
+Marks: 535
+</div>
+
+</section>
+
+<section id="contact" class="contact">
+
+<h1 class="title">Contact Me</h1>
+
+<p>📧 srilakshmisaichitturi@gmail.com</p>
+
+<p>📱 +91 7207417126</p>
+
+<br>
+
+<a href="https://github.com/srilakshmisaichitturi-hue" target="_blank" class="btn">
+GitHub
+</a>
+
+<a href="https://www.linkedin.com/in/srilakshmisai-chitturi-0ba72b32b/" target="_blank" class="btn">
+LinkedIn
+</a>
+
+<a href="mailto:srilakshmisaichitturi@gmail.com?subject=Hiring Inquiry" class="btn">
+Hire Me
+</a>
+
+</section>
+
+<footer>
+
+<h3>Sri Lakshmi Sai</h3>
+
+<p>Email: srilakshmisaichitturi@gmail.com</p>
+
+<p>Phone: +91 7207417126</p>
+
+<p>Made for Internship Portfolio Submission © 2026</p>
+
+</footer>
+
+<script>
+
+const text = "Software Developer | ML Enthusiast | Web Developer";
+
+let i = 0;
+
+function typingEffect(){
+
+if(i < text.length){
+
+document.getElementById("typing").innerHTML += text.charAt(i);
+
+i++;
+
+setTimeout(typingEffect,80);
+
+}
+
+}
+
+typingEffect();
+
+</script>
+
+</body>
+</html>
